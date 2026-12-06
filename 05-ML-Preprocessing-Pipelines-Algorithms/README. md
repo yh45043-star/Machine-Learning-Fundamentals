@@ -1,0 +1,63 @@
+Machine Learning Fundamentals
+
+My Machine Learning learning and practice notebooks covering data preprocessing, Scikit-learn pipelines, classification and regression algorithms.
+
+1. Data Preprocessing
+
+- Data Cleaning
+- Handling Missing Values
+- Handling Duplicate Data
+- Label Encoding
+- One-Hot Encoding
+- Feature Scaling
+- Standardization and Normalization
+- Outlier Detection and Treatment
+- Feature Selection
+- Train-Test Split
+
+2. Machine Learning Pipelines
+
+- Scikit-learn Pipeline
+- ColumnTransformer
+- Numerical and Categorical Pipelines
+- Custom Transformers
+- End-to-End ML Workflows
+- Model Persistence using Joblib and Pickle
+
+3. Classification Algorithms
+
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Decision Tree Classifier
+- Random Forest Classifier
+- Support Vector Machine (SVM)
+- Naive Bayes
+- Model Evaluation
+- Confusion Matrix
+- Precision, Recall and F1-Score
+- ROC-AUC Curve
+- Cross-Validation
+
+4. Regression Algorithms
+
+- Simple Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression
+- Ridge Regression
+- Lasso Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+- Model Evaluation
+- MAE, MSE and RMSE
+- R² Score
+
+5. Practical Projects
+
+- Titanic Survival Prediction
+- Iris Classification
+- Placement Prediction
+- IQ and CGPA Prediction
+
+Purpose
+
+Building a strong foundation in Machine Learning through practical implementation, experimentation, model evaluation and end-to-end workflows using Python and Scikit-learn.
